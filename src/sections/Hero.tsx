@@ -61,7 +61,7 @@ const Hero = () => {
                 className="group inline-flex items-center justify-center px-8 py-4 bg-transparent border-2 border-white text-white font-medium rounded-xl transition-all duration-300 hover:bg-white/10"
               >
                 <Handshake size={18} className="mr-2" />
-                Partner With Us
+                Become a Partner
               </button>
             </div>
 

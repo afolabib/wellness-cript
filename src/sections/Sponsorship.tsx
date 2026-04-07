@@ -21,7 +21,7 @@ const Sponsorship = () => {
         {/* Header */}
         <div className="text-center max-w-2xl mx-auto mb-12 reveal">
           <span className="text-sm font-medium text-white/70 uppercase tracking-wider mb-4 block">
-            Partner With Us
+            Become a Partner
           </span>
           <h2 className="font-serif text-4xl md:text-5xl text-white leading-tight mb-4">
             Align with trust.

@@ -43,7 +43,7 @@ const CTASection = () => {
               className="group inline-flex items-center justify-center px-8 py-4 bg-transparent border-2 border-white text-white font-medium rounded-xl transition-all hover:bg-white/10"
             >
               <Handshake size={20} className="mr-3" />
-              Partner With Us
+              Become a Partner
             </a>
           </div>
         </div>
